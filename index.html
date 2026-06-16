@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>متجر إلكتروني احترافي</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>متجري الرقمي</h1>
+            <div class="cart-icon" onclick="toggleCart()">
+                🛒 سلة المشتريات (<span id="cart-count">0</span>)
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="products-grid" id="products-container">
+            </section>
+
+        <aside class="cart-sidebar" id="cart-sidebar">
+            <div class="cart-header">
+                <h3>عناصر السلة</h3>
+                <button onclick="toggleCart()">إغلاق X</button>
+            </div>
+            <div class="cart-items" id="cart-items">
+                </div>
+            <div class="cart-footer">
+                <p>الإجمالي: <span id="cart-total">0</span> ريال</p>
+                <button class="checkout-btn" onclick="checkout()">إتمام الشراء</button>
+            </div>
+        </aside>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
